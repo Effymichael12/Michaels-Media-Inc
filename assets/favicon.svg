@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 -145 820 820"><defs>
+ <linearGradient id="navy" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2A3752"/><stop offset="1" stop-color="#141C2E"/></linearGradient>
+ <linearGradient id="navy2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26324B"/><stop offset="1" stop-color="#141C2E"/></linearGradient>
+ <linearGradient id="green" x1="0.1" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#2BBF86"/><stop offset="0.55" stop-color="#12A672"/><stop offset="1" stop-color="#0A8559"/></linearGradient>
+ <linearGradient id="greenCone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20B27B"/><stop offset="1" stop-color="#0A8559"/></linearGradient>
+ <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="bodyClip"><rect x="0" y="0" width="560" height="450" rx="96"/></clipPath>
+ <clipPath id="coneClip"><path d="M560.00,170.91A10,10 0 0 1 566.46,161.55L673.04,121.18A14,14 0 0 1 692.00,134.27L692.00,336.44A14,14 0 0 1 673.48,349.69L566.77,313.31A10,10 0 0 1 560.00,303.84Z"/></clipPath>
+</defs><g transform="translate(60,40)">
+ <!-- lens cone -->
+ <path d="M540.00,118.91A10,10 0 0 1 546.47,109.56L679.40,59.34A30,30 0 0 1 720.00,87.40L720.00,362.60A30,30 0 0 1 679.40,390.66L546.47,340.44A10,10 0 0 1 540.00,331.09Z" fill="url(#navy2)"/>
+ <path d="M560.00,170.91A10,10 0 0 1 566.46,161.55L673.04,121.18A14,14 0 0 1 692.00,134.27L692.00,336.44A14,14 0 0 1 673.48,349.69L566.77,313.31A10,10 0 0 1 560.00,303.84Z" fill="url(#greenCone)"/>
+ <g clip-path="url(#coneClip)"><path d="M560,164L692,114L692,152L560,200Z" fill="#fff" fill-opacity="1"/></g>
+ <!-- body -->
+ <rect x="0" y="0" width="560" height="450" rx="96" fill="url(#navy)"/>
+ <g clip-path="url(#bodyClip)"><rect x="0" y="0" width="560" height="190" fill="url(#gloss)"/></g>
+ <!-- M mark -->
+ <g transform="translate(135,84) scale(1.25)" fill="url(#green)">
+  <path d="M0.00,40.00A40,40 0 0 1 40.00,0.00L40.20,0.00A14,14 0 0 1 50.10,4.10L111.76,65.76A6,6 0 0 0 120.24,65.76L181.90,4.10A14,14 0 0 1 191.80,0.00L192.00,0.00A40,40 0 0 1 232.00,40.00L232.00,51.72A20,20 0 0 1 226.14,65.86L123.07,168.93A10,10 0 0 1 108.93,168.93L5.86,65.86A20,20 0 0 1 0.00,51.72Z"/><path d="M0,117A78,78 0 0 1 78,195L78,201Q78,225 54,225L52,225A52,52 0 0 1 0,173Z"/><path d="M232,117A78,78 0 0 0 154,195L154,201Q154,225 178,225L180,225A52,52 0 0 0 232,173Z"/>
+ </g>
+</g>
+</svg>
