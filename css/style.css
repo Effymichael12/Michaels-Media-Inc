@@ -82,6 +82,14 @@ h2.title{font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.05;letter-spacing:-.03
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* ───────── generic section ───────── */
+.clients{background:var(--navy);color:#fff;text-align:center;padding:2rem 1.25rem 0}
+.clients p{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:1.1rem}
+.clients ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 2.75rem}
+.clients li{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.5)}
+.clients img{width:28px;height:28px;object-fit:contain;opacity:.5}
+.clients img[src$=".jpg"]{border-radius:7px;filter:grayscale(1);opacity:.65}
+@media(max-width:600px){.clients ul{display:grid;grid-template-columns:repeat(2,max-content);gap:1rem 1.5rem}.clients li{font-size:.8rem}}
+.clients+.work{padding-top:clamp(3.5rem,8vw,6rem)}
 .block{padding:clamp(4.5rem,11vw,9rem) 0}
 .head{margin-bottom:clamp(2rem,5vw,3.5rem)}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
