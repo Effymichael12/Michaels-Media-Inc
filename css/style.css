@@ -119,6 +119,9 @@ h2.title{font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.05;letter-spacing:-.03
 .player-close{display:block;margin:0 0 .5rem auto;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:1.5rem;line-height:1}
 .player-body{max-height:calc(94dvh - 90px);overflow:auto;border-radius:16px;background:#fff}
 .player-body iframe{display:block;width:100%;border:0}
+.player.yt{width:min(400px,100vw - 24px,(94dvh - 90px) * .5625)}
+.player.yt .player-body{background:#000}
+.player.yt iframe{aspect-ratio:9/16}
 .player-link{display:block;text-align:center;padding-top:.6rem;font-size:.9rem;text-decoration:underline}
 
 .detail{position:relative;text-align:center;margin-top:.8rem;min-height:120px;padding:0 20px}

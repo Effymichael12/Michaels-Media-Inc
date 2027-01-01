@@ -135,20 +135,29 @@
       glow.style.setProperty('--g', glows[n % glows.length]);
     });
   }, { passive: true });
-  /* Instagram player: tap the centred card */
+  /* video player (YouTube or Instagram): tap the centred card */
   const player = $('.player');
   const body = $('.player-body', player);
   const open = (c) => {
-    const code = c.dataset.ig; if (!code) return;
-    const ratio = +c.dataset.ratio || 0.8;   // Instagram shows vertical reels at 4:5
-    const w = Math.min(400, innerWidth - 24);
+    const { yt, ig } = c.dataset; if (!yt && !ig) return;
     const f = document.createElement('iframe');
-    f.src = `https://www.instagram.com/p/${code}/embed/`;
     f.title = c.dataset.title;
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.style.height = `${Math.round(w / ratio) + 240}px`;  // video + Instagram header and footer
+    const link = $('.player-link', player);
+    player.classList.toggle('yt', !!yt);
+    if (yt) {
+      f.src = `https://www.youtube.com/embed/${yt}?autoplay=1&playsinline=1&rel=0`;
+      link.href = `https://www.youtube.com/shorts/${yt}`;
+      link.textContent = 'Open on YouTube';
+    } else {
+      const ratio = +c.dataset.ratio || 0.8;   // Instagram shows vertical reels at 4:5
+      const w = Math.min(400, innerWidth - 24);
+      f.src = `https://www.instagram.com/p/${ig}/embed/`;
+      f.style.height = `${Math.round(w / ratio) + 240}px`;  // video + Instagram header and footer
+      link.href = `https://www.instagram.com/p/${ig}/`;
+      link.textContent = 'Open on Instagram';
+    }
     body.replaceChildren(f);
-    $('.player-link', player).href = `https://www.instagram.com/p/${code}/`;
     player.showModal();
   };
   $('.player-close', player).addEventListener('click', () => player.close());
