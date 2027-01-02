@@ -84,7 +84,7 @@
 
   const data = cards.map(c => ({
     kind: c.dataset.kind, title: c.dataset.title, desc: c.dataset.desc,
-    meta: (c.dataset.meta || '').split('|')
+    meta: (c.dataset.meta || '').split('|'), views: c.dataset.views
   }));
 
   data.forEach((_, i) => {
@@ -107,7 +107,8 @@
       $('.kind', detail).textContent = d.kind;
       $('h3', detail).textContent = d.title;
       $('p', detail).textContent = d.desc;
-      $('.meta', detail).innerHTML = d.meta.map(m => `<span>${m}</span>`).join('');
+      $('.meta', detail).innerHTML = d.meta.map(m => `<span>${m}</span>`).join('') +
+        (d.views ? `<span class="hot">${d.views} views on YouTube</span>` : '');
       detail.classList.remove('swap');
     }, active === 0 && !detail.dataset.ready ? 0 : 180);
     detail.dataset.ready = 1;
